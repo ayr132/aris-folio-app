@@ -1,9 +1,10 @@
 <script>
 import FeatherIcon from '../reusable/FeatherIcon.vue';
+import ResumeButton from '../reusable/ResumeButton.vue';
 
 export default {
 	name: 'AppBanner',
-	components: { FeatherIcon },
+	components: { FeatherIcon, ResumeButton },
 	data: () => ({ theme: localStorage.getItem('theme') || 'light' }),
 };
 </script>
@@ -47,6 +48,9 @@ export default {
 				>
 					Get in touch
 				</router-link>
+				<ResumeButton
+					button-class="font-general-medium flex items-center gap-2 px-6 py-3 rounded-lg border border-brand-200 dark:border-ternary-dark bg-brand-50 dark:bg-ternary-dark text-gray-600 dark:text-ternary-light hover:bg-brand-500 hover:text-white duration-300"
+				/>
 			</div>
 		</div>
 

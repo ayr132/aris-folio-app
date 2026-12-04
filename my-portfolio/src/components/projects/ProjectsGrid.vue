@@ -2,10 +2,11 @@
 import feather from 'feather-icons';
 import ProjectsFilter from './ProjectsFilter.vue';
 import ProjectSingle from './ProjectSingle.vue';
-import projects, { categories } from '../../data/projects';
+import FeatherIcon from '../reusable/FeatherIcon.vue';
+import projects, { categories, categoryNotes } from '../../data/projects';
 
 export default {
-	components: { ProjectSingle, ProjectsFilter },
+	components: { ProjectSingle, ProjectsFilter, FeatherIcon },
 	data() {
 		// A link like /projects?category=Game Development opens with that filter applied.
 		const fromRoute = this.$route.query.category;
@@ -17,6 +18,9 @@ export default {
 		};
 	},
 	computed: {
+		categoryNote() {
+			return categoryNotes[this.selectedCategory] || '';
+		},
 		filteredProjects() {
 			const search = this.searchProject.trim().toLowerCase();
 			return this.projects.filter(
@@ -89,6 +93,18 @@ export default {
 				<ProjectsFilter v-model="selectedCategory" />
 			</div>
 		</div>
+
+		<p
+			v-if="categoryNote"
+			class="font-general-regular flex items-start gap-3 mt-6 rounded-lg bg-brand-50 dark:bg-ternary-dark px-4 py-3 text-left text-ternary-dark dark:text-ternary-light"
+		>
+			<FeatherIcon
+				name="info"
+				:size="20"
+				class="mt-0.5 text-brand-500 dark:text-brand-300"
+			/>
+			<span>{{ categoryNote }}</span>
+		</p>
 
 		<div
 			class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-6 sm:gap-10"

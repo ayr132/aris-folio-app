@@ -2,7 +2,7 @@
 import AppBanner from '@/components/shared/AppBanner';
 import FeatherIcon from '@/components/reusable/FeatherIcon.vue';
 
-// The four areas of work. External sites open in a new tab; the two
+// The areas of work. External sites open in a new tab; the two
 // collections open the Projects page filtered to that category.
 const work = [
 	{
@@ -37,6 +37,14 @@ const work = [
 		to: { path: '/projects', query: { category: 'Game Development' } },
 		link: 'Explore projects',
 	},
+	{
+		tag: 'Data Visualisation',
+		title: 'Data Visualisation Projects',
+		text: 'Tableau dashboards that turn raw sales data into clear answers: category, product, regional and trend analysis.',
+		icon: 'bar-chart-2',
+		to: { path: '/projects', query: { category: 'Data Visualisation' } },
+		link: 'Explore projects',
+	},
 ];
 
 export default {
@@ -66,7 +74,7 @@ export default {
 					:href="item.href"
 					:target="item.href ? '_blank' : undefined"
 					:rel="item.href ? 'noopener noreferrer' : undefined"
-					class="group flex flex-col text-left rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 p-7 bg-secondary-light dark:bg-ternary-dark duration-300"
+					class="group flex flex-col text-left rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 p-7 bg-secondary-light dark:bg-ternary-dark duration-300 sm:last:odd:col-span-2 sm:last:odd:justify-self-center sm:last:odd:w-[calc(50%-1.25rem)]"
 				>
 					<span
 						class="flex items-center justify-center w-12 h-12 mb-5 rounded-xl bg-brand-50 dark:bg-secondary-dark text-brand-500 dark:text-brand-300"

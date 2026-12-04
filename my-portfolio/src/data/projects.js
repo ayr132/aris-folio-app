@@ -6,7 +6,14 @@ export const categories = [
 	'Tutoring',
 	'Web Application',
 	'Game Development',
+	'Data Visualisation',
 ];
+
+// Optional note shown above the cards when a category filter is selected.
+export const categoryNotes = {
+	'Data Visualisation':
+		'I designed and built all of these graphs in Tableau, turning raw sales data into clear, question-led charts.',
+};
 
 const projects = [
 	{
@@ -69,6 +76,28 @@ const projects = [
 			'A classic Snake game rebuilt for the browser. Play, eat, and grow your way to a high score.',
 		url: 'https://snake-game-0acb2d.gitlab.io/',
 		linkText: 'Play game',
+	},
+	{
+		id: 7,
+		title: 'Global Superstore Sales Analysis',
+		category: 'Data Visualisation',
+		tag: 'Data Viz · Tableau',
+		icon: 'bar-chart-2',
+		description:
+			'Tableau charts built from the Global Superstore dataset, comparing sales by category, ranking the top 10 products and tracking the sales trend over four years.',
+		url: '/projects/infovis/global-superstore.pdf',
+		linkText: 'View charts',
+	},
+	{
+		id: 8,
+		title: 'TechMart Sales Dashboard',
+		category: 'Data Visualisation',
+		tag: 'Data Viz · Tableau',
+		icon: 'pie-chart',
+		description:
+			'A question-led analysis of TechMart sales data: which categories, products and regions drive sales and profit, each answered with a focused Tableau chart.',
+		url: '/projects/infovis/techmart-sales.pdf',
+		linkText: 'View charts',
 	},
 ];
 

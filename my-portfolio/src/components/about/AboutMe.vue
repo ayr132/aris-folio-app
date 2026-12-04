@@ -1,5 +1,8 @@
 <script>
+import ResumeButton from '../reusable/ResumeButton.vue';
+
 export default {
+	components: { ResumeButton },
 	setup() {
 		return {
 			// TODO: replace this placeholder text with your own bio.
@@ -49,6 +52,7 @@ export default {
 			>
 				{{ bio.bio }}
 			</p>
+			<div class="mt-6"><ResumeButton /></div>
 		</div>
 	</div>
 </template>

@@ -44,7 +44,7 @@ export const designTools = [
 ];
 
 export const techIntro =
-	'On the development side I build responsive web apps, from plain HTML and JavaScript tools like SplitBill to Vue front ends and Laravel back ends.';
+	'On the development side I build responsive web apps, from plain HTML and JavaScript tools like SplitBill to Vue front ends and Laravel back ends. I also use Tableau to turn data into clear, insightful charts.';
 
 export const techSkills = [
 	{ id: 'html', name: 'HTML & CSS', icon: 'layout' },
@@ -53,5 +53,6 @@ export const techSkills = [
 	{ id: 'tw', name: 'Tailwind CSS', icon: 'wind' },
 	{ id: 'laravel', name: 'PHP & Laravel', icon: 'server' },
 	{ id: 'git', name: 'Git & GitHub', icon: 'git-branch' },
+	{ id: 'tableau', name: 'Tableau (data visualisation)', icon: 'bar-chart-2' },
 	{ id: 'ux', name: 'Responsive & accessible UI', icon: 'smartphone' },
 ];
