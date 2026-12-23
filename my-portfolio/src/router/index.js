@@ -24,6 +24,13 @@ const routes = [
 		meta: { title: 'Aris | Projects' },
 	},
 	{
+		path: '/projects/suara',
+		name: 'Suara',
+		component: () =>
+			import(/* webpackChunkName: "suara" */ '../views/Suara.vue'),
+		meta: { title: 'Aris | SUARA' },
+	},
+	{
 		path: '/contact',
 		name: 'Contact',
 		component: () =>

@@ -1,4 +1,5 @@
 // Every project shown on the site. `url: null` means it isn't deployed yet.
+// A project with `to` opens its own page on this site, which embeds `url`.
 // `icon` is a Feather icon name (https://feathericons.com).
 
 export const categories = [
@@ -75,6 +76,18 @@ const projects = [
 		description:
 			'A classic Snake game rebuilt for the browser. Play, eat, and grow your way to a high score.',
 		url: 'https://snake-game-0acb2d.gitlab.io/',
+		linkText: 'Play game',
+	},
+	{
+		id: 9,
+		title: 'SUARA',
+		category: 'Game Development',
+		tag: 'Visual Novel · Final Year Project',
+		icon: 'message-circle',
+		description:
+			'My final year project: a simulation and interactive visual novel game about living the life of someone diagnosed with depression.',
+		url: 'https://suara-531e60.gitlab.io/SUARA.html',
+		to: '/projects/suara',
 		linkText: 'Play game',
 	},
 	{

@@ -4,15 +4,29 @@ import FeatherIcon from '../reusable/FeatherIcon.vue';
 export default {
 	components: { FeatherIcon },
 	props: ['project'],
+	computed: {
+		// Own page on this site, external link, or a plain card if not deployed yet.
+		tag() {
+			if (this.project.to) return 'router-link';
+			return this.project.url ? 'a' : 'div';
+		},
+		linkProps() {
+			if (this.project.to) return { to: this.project.to };
+			if (!this.project.url) return {};
+			return {
+				href: this.project.url,
+				target: '_blank',
+				rel: 'noopener noreferrer',
+			};
+		},
+	},
 };
 </script>
 
 <template>
 	<component
-		:is="project.url ? 'a' : 'div'"
-		:href="project.url || undefined"
-		:target="project.url ? '_blank' : undefined"
-		:rel="project.url ? 'noopener noreferrer' : undefined"
+		:is="tag"
+		v-bind="linkProps"
 		class="group flex flex-col text-left rounded-xl shadow-lg p-7 mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark duration-300"
 		:class="
 			project.url
